@@ -1,4 +1,15 @@
-# TerimalRtdm-examples
+# I no longer use a seperate repo for examples and now use cargo examples in the main repo, hence why this repo is archived.
+
+https://github.com/had2020/TerimalRtdm/tree/main/examples
+
+
+
+
+
+
+
+OUTDATED:
+
 This is a collection of Rust binary examples for the TermialRtdm crate.
 
 - **Main Crate:** [TerimalRtdm on GitHub](https://github.com/had2020/TerimalRtdm)
